@@ -4,6 +4,7 @@ Roll-up of completed pipeline runs. Open a date link for the full step-by-step l
 
 | Brief date | Status | Published | Steps | Anomalies | Log |
 |------------|--------|-----------|-------|-----------|-----|
+| `2026-12-05` | warning | — | 6 | techmeme_fetcher: No Techmeme newsletter matched for target date; tldr_fetcher: No TLDR RSS entries matched for target date; merge_cleaner: skipped — Both Techmeme and TLDR sources empty; merge aborted; filter_scorer: skipped — Missing input file: blocks_2026-12-05.json; enrich: skipped — Missing blocks file for 2026-12-05; build_site_data: skipped — Missing processed_2026-12-05.json | [2026-12-05](2026-12/2026-12-05.md) |
 | `2026-12-02` | warning | — | 6 | techmeme_fetcher: No Techmeme newsletter matched for target date; tldr_fetcher: No TLDR RSS entries matched for target date; merge_cleaner: skipped — Both Techmeme and TLDR sources empty; merge aborted; filter_scorer: skipped — Missing input file: blocks_2026-12-02.json; enrich: skipped — Missing blocks file for 2026-12-02; build_site_data: skipped — Missing processed_2026-12-02.json | [2026-12-02](2026-12/2026-12-02.md) |
 | `2026-12-01` | warning | — | 6 | techmeme_fetcher: No Techmeme newsletter matched for target date; tldr_fetcher: No TLDR RSS entries matched for target date; merge_cleaner: skipped — Both Techmeme and TLDR sources empty; merge aborted; filter_scorer: skipped — Missing input file: blocks_2026-12-01.json; enrich: skipped — Missing blocks file for 2026-12-01; build_site_data: skipped — Missing processed_2026-12-01.json | [2026-12-01](2026-12/2026-12-01.md) |
 | `2026-11-28` | warning | — | 6 | techmeme_fetcher: No Techmeme newsletter matched for target date; tldr_fetcher: No TLDR RSS entries matched for target date; merge_cleaner: skipped — Both Techmeme and TLDR sources empty; merge aborted; filter_scorer: skipped — Missing input file: blocks_2026-11-28.json; enrich: skipped — Missing blocks file for 2026-11-28; build_site_data: skipped — Missing processed_2026-11-28.json | [2026-11-28](2026-11/2026-11-28.md) |
@@ -77,4 +78,4 @@ Roll-up of completed pipeline runs. Open a date link for the full step-by-step l
 | `2026-06-09` | success | 25 | 6 | — | [2026-06-09](2026-06/2026-06-09.md) |
 | `2026-06-08` | success | 28 | 6 | — | [2026-06-08](2026-06/2026-06-08.md) |
 
-_Latest brief date: `2026-12-02`_
+_Latest brief date: `2026-12-05`_
